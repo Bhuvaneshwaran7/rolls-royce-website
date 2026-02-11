@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolls Royce</title>
+
+    <link rel="icon" href="./img/icon-1.png">
+    <link rel="stylesheet" href="./style.css">
+
+     <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Quicksand:wght@300&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+@media (max-width: 480px) {
+
+  /* navbar*/
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+
+    nav .logo img {
+        width: 140px;
+        height: auto;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 12px;
+        text-align: center;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+    /* FORM */
+    .login-container {
+        width: max-content;
+        height: max-content;
+        margin-right: 0px;
+        padding: 0 10px;
+        margin-left: 25px;
+    }
+
+    .login {
+        width: 100%;
+        height: max-content;
+        padding: 15px;
+    }
+
+    .login img {
+        width: 120px;
+    }
+
+    .login input,
+    .login select {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .learn1 {
+        flex-direction: column;
+    }
+
+    .custom-learn-more-btn {
+        width: 100%;
+    }
+
+    /* MAIN FOOTER SECTION (3 columns → 1 column) */
+        /* MAIN FOOTER SECTION */
+    .main {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .boxes ul {
+        padding-left: 0;
+    }
+
+    .boxes ul li {
+        margin: 5px 0;
+    }
+
+    .boxes ul li a {
+        padding-left: 0;
+        font-size: 14px;
+    }
+
+    .inbox i {
+        font-size: 22px;
+        margin: 5px;
+    }
+
+   /* BOTTOM FOOTER */
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer img {
+        width: 120px;
+        height: auto;
+    }
+
+    .footer-1 ul {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .footer-1 ul li a {
+        font-size: 14px;
+    }
+}
+
+</style>
+<body>
+     <nav>
+        <div class="logo">
+            <img src="./img/Mask group.png" alt="">
+        </div>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about us.html">About us</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./service.html">Product & Services</a></li>
+
+        </ul>
+    </nav>
+    <section>
+          
+        <form action="#">
+            <div class="login-container">
+            <div class="login">
+                <img src="./img/rolls-royce-logo.png" alt="">
+                <div class="username">
+                    <p><big style="color: blue;font-weight: bold;">Book a car</big></p>
+                    <label for="">Name</label><br>
+                     <input type="text" name="username" id="" placeholder="username" required><br>
+                
+                    <label for="">Phone number</label><br>
+                    <input type="text" name="contact" id="" placeholder="phone number" required>
+                </div>
+                <div class="dob">
+                    <label for="">Date of Birth</label><br>
+                    <input type="date" name="D O B" id="" placeholder="Date of Birth"placeholder="Date of Birth"required>
+                </div>
+                <div class="gender">
+                    <label for="">Gender</label><br>
+                    <input type="radio" name="gender">
+                    <label for="">Male</label>
+                    <input type="radio" name="gender">
+                    <label for="">Female</label>
+                     <input type="radio" name="gender">
+                    <label for="">Other</label><br>
+                    <label for="country">country</label><br>
+                    <select name="country" id="country">
+                    <option value="India">India</option>
+                    <option value="America">America</option>
+                    <option value="Africa">Africa</option>
+                    <option value="China">China</option>
+                    <option value="Russia">Russia</option>
+                    <option value="Pakistan">Pakistan</option></select><br>
+                    <label for="">Car model</label><br>
+                    <select name="models" id="models">
+                    <option value="Rolls-Royce Spectre">Rolls-Royce Spectre</option>
+                    <option value="Rolls-Royce Phantom">Rolls-Royce Phantom</option>
+                    <option value="Rolls-Royce Cullinan">Rolls-Royce Cullinan</option>
+                    <option value="Rolls-Royce Ghost Series II">Rolls-Royce Ghost Series II</option>
+                    <option value="Rolls-Royce Spectre Black Badge">Rolls-Royce Spectre Black Badge</option>
+                    </select><br>
+                    <div class="register">
+                        <label for="">Redistration Date</label><br>
+                        <input type="datetime-local" name="" id=""><br>
+                    </div>
+                    
+
+                    <div class="learn1">
+                    <button class="custom-learn-more-btn"><a href="./payment.html">Submit</a>
+                        <span class="button-text"></span>
+                        <div class="circle"></div>
+                        <div class="arrow"></div>
+                    </button>
+
+                    <button class="custom-learn-more-btn"><a href="">Reset</a>
+                        <span class="button-text"></span>
+                        <div class="circle"></div>
+                        <div class="arrow"></div>
+                    </button>
+                </div>
+
+
+                </div>
+                
+             </div>   
+            </div>
+            
+        </form>
+       
+    <div class="main">
+            <div class="box">
+                <p>A force for progress; <br>
+                    powering, protecting and connecting people <br>everywhere. <br><br><br><br><br><br>
+                    &copy;Rolls-Royce plc 2025.All rights reserved.</p>
+
+            </div>
+            <div class="boxes">
+                <ul>
+                    <li><a href="./index.html">HOME</a></li><br>
+                    <li><a href="./about us.html">About us</a></li><br>
+                    <li><a href="./contact.html">Contact</a></li><br>
+                    <li><a href="./service.html">Product & Services</a></li><br>
+                </ul>
+            </div>
+
+            <div class="inbox">
+                <p> <big>FOLLOW US</big><br>
+                    <i class="fa-brands fa-square-facebook"></i>
+                    <i class="fa-brands fa-square-x-twitter"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </p>
+
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer">
+                <p><img src="./img/Mask group.png" alt="">
+                    &copy;copy writters and developers</p>
+            </div>
+
+            <div class="footer-1">
+                <ul>
+                    <li><a href="">Site map</a></li>
+                    <li><a href="">use of cookies</a></li>
+                    <li><a href="">Cookies setting</a></li>
+                    <li><a href="">Legal information</a></li>
+                    <li><a href="">Data privacy</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolls Royce</title>
+
+    <link rel="icon" href="./img/icon-1.png">
+    <link rel="stylesheet" href="./style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Quicksand:wght@300&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<style>
+    /* Mobile (max-width: 480px)*/
+@media (max-width: 600px) {
+
+    /* navbar */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav .logo img {
+        height: 70px;
+        width: 140px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    nav ul li a {
+        font-size: 15px;
+    }
+
+
+    .service-container {
+        flex-direction: column;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .service {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .service1 img {
+        width: 90%;
+    }
+   
+
+    .service2 {
+        padding: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .price p {
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .custom-learn-more-btn {
+        
+        align-self: center;
+        margin-top: 10px;
+    }
+    /* LOWER FOOTER SECTION */
+    .main {
+        height: max-content;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .boxes a {
+        padding-left: 0;
+    }
+
+    .boxes ul li {
+        margin: 8px 0;
+    }
+
+    .inbox i {
+        font-size: 22px;
+    }
+
+    /* FINAL FOOTER */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 20px;
+        gap: 20px;
+    }
+
+    .footer img {
+        width: 150px;
+        height: auto;
+    }
+
+    .footer-1 ul {
+        flex-direction: column;
+        gap: 12px;
+        padding: 0;
+    }
+
+    .footer-1 a {
+        font-size: 14px;
+    }
+
+   
+}
+
+/* Tablet (max-width: 768px)*/
+@media (max-width: 768px) {
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .service-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .service {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .service1 img {
+        width: 80%;
+    }
+
+    .service2 {
+        padding: 20px;
+        text-align: center;
+    }
+
+}
+
+/*  Medium screens (max-width: 1024px)*/
+@media (max-width: 1024px) {
+
+    .service-container {
+        width: 95%;
+        margin: auto;
+    }
+
+    .service1 img {
+        width: 70%;
+    }
+
+    .service2 {
+        padding: 25px;
+    }
+}
+
+/* 🖥 Large Screens (1120px+ fine tuning)*/
+@media (min-width: 1120px) {
+    .service-container {
+        width: 80%;
+        margin: auto;
+    }
+
+    .service1 img {
+        width: 60%;
+    }
+}
+
+</style>
+
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="./img/Mask group.png" alt="">
+        </div>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about us.html">About us</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./service.html">Product & Services</a></li>
+
+        </ul>
+    </nav>
+
+    <section>
+
+        <div class="div">
+
+        <div class="service-container">
+
+
+            <div class="service">
+                     
+                <div class="service1">
+                    <p><img src="./img/spectre-rolls.webp" alt=""> <br>
+
+                        <big style="font-size: 26px;">Spectre</big> <br> <big>Rolls Royce</big></p>
+                </div>
+                <div class="price">
+                    <p><big style="font-weight: bold; color: blue;">₹ 7.85cr</big> <br>On-road price in New Delhi</p>
+                </div>
+                <div class="learn">
+                    <button class="custom-learn-more-btn"><a href="./login.html">Book Now</a>
+                        <span class="button-text"></span>
+                        <div class="circle"></div>
+                        <div class="arrow"></div>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="service2">
+                <p>
+                    <big style="font-size: 35px;font-weight: bold;">Rolls-Royce Spectre </big><br><br><br>
+                    Rolls-Royce Spectre price for the base model starts at Rs. 7.50 Crore and the top model price
+                    <br>goes
+                    upto Rs. 9.50 Crore (Avg. ex-showroom). Spectre price for 2 variants is listed below. <br><br>
+
+                    <big style="color: gray; font-weight: bold">Variants</big><br>
+                    <big style="color: brown;font-weight: bold;">Spectre Coupe </big><br>
+                    102 kWh, Electric, Automatic, <br>530 km <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 7.50 Crore</span> <br><br><br>
+
+                    <big style="color: gray;font-weight: bold">Variants</big><br>
+                    <big style="color:brown;font-weight: bold;">Spectre Black Badge</big> <br>
+                    102 kWh, Electric, Automatic, <br> 530 km <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 9.50 Crore</span>
+                </p>
+            </div>
+        </div>
+
+
+
+        <div class="service-container">
+
+
+            <div class="service">
+
+                <div class="service1">
+
+                    <p><img src="./img/phantom-rolls.webp" alt=""> <br>
+
+                        <big style="font-size: 26px;">Phantom</big> <br> <big>Rolls Royce</big></p>
+                </div>
+                <div class="price">
+                    <p><big style="font-weight: bold; color: blue;">₹ 9.50cr</big> <br>On-road price in New Delhi</p>
+                </div>
+                <div class="learn">
+                    <button class="custom-learn-more-btn"><a href="./login.html">Book Now</a>
+                        <span class="button-text"></span>
+                        <div class="circle"></div>
+                        <div class="arrow"></div>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="service2">
+                <p>
+                    <big style="font-size: 35px;font-weight: bold;">Rolls-Royce Phantom </big><br><br><br>
+                    Rolls-Royce Phantom price for the base model is Rs. 9.50 Crore (Avg. ex-showroom). Phantom <br>price
+                    for 1 variant is listed below. <br><br>
+
+                    <big style="color: gray; font-weight: bold">Variants</big><br>
+                    <big style="color: brown;font-weight: bold;">Phantom Sedan </big><br>
+                    6749 cc, Petrol, Automatic (TC), <br>7.1 kmpl, 563 bhp <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 9.50 Crore</span> <br><br><br>
+
+
+                </p>
+            </div>
+        </div>
+
+
+        <div class="service-container">
+
+
+            <div class="service">
+
+                <div class="service1">
+
+                    <p><img src="./img/cullinan-2.jpeg" alt=""> <br>
+
+                        <big style="font-size: 26px;">Cullinan</big> <br> <big>Rolls Royce</big></p>
+                </div>
+                <div class="price">
+                    <p><big style="font-weight: bold; color: blue;">₹ 6.95 Cr</big> <br>On-road price in New Delhi</p>
+                </div>
+                <div class="learn">
+                    <button class="custom-learn-more-btn"><a href="./login.html">Book Now</a>
+                        <span class="button-text"></span>
+                        <div class="circle"></div>
+                        <div class="arrow"></div>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="service2">
+                <p>
+                    <big style="font-size: 35px;font-weight: bold;">Rolls-Royce Cullinan </big><br><br><br>
+                    Rolls-Royce Cullinan price for the base model is Rs. 6.95 Crore (Avg. ex-showroom). Cullinan <br>
+                    price
+                    for 1 variant is listed below. <br><br>
+
+                    <big style="color: gray; font-weight: bold">Variants</big><br>
+                    <big style="color: brown;font-weight: bold;">Cullinan SUV</big><br>
+                    6749 cc, Petrol, Automatic (TC), <br>6.6 kmpl, 563 bhp <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 6.95 Crore</span> <br><br><br>
+
+                </p>
+            </div>
+        </div>
+
+
+
+        <div class="service-container">
+
+
+            <div class="service">
+
+                <div class="service1">
+
+                    <p><img src="./img/ghost-rolls.webp" alt=""> <br>
+
+                        <big style="font-size: 26px;"> Ghost Series II</big> <br> <big>Rolls Royce</big></p>
+                </div>
+                <div class="price">
+                    <p><big style="font-weight: bold; color: blue;">₹ 4.48 Cr</big> <br>On-road price in New Delhi</p>
+                </div>
+                <div class="learn">
+                    <button class="custom-learn-more-btn"><a href="./login.html">Book Now</a>
+                        <span class="button-text"></span>
+                        <div class="circle"></div>
+                        <div class="arrow"></div>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="service2">
+                <p>
+                    <big style="font-size: 35px;font-weight: bold;">Rolls-Royce Ghost Series II</big><br><br><br>
+                    Rolls-Royce Ghost Series II is a 5 seater Sedan with the last recorded price of Rs. 4.48 - 5.32 <br>
+                    Crore. It is available in 4 variants, 6592 cc engine option and 1 transmission option : Automatic.
+                    <br>
+                    The Ghost Series II is available in 14 colours. <br>Rolls-Royce Ghost Series II mileage is 8.4 kmpl.
+                    <br><br>
+
+                    <big style="color: gray; font-weight: bold">Variants</big><br>
+                    <big style="color: brown;font-weight: bold;">6.6 [2014-2020] </big><br>
+                    6592 cc, Petrol, Automatic, <br> 9.52 kmpl, 563 bhp <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 4.48 Crore</span> <br><br><br>
+
+                    <big style="color: gray;font-weight: bold">Variants</big><br>
+                    <big style="color:brown;font-weight: bold;">6.6</big> <br>
+                    6592 cc, Petrol, Automatic, <br> 9.52 kmpl, 563 bhp <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 4.67 Crore</span><br><br><br>
+
+                   
+
+                </p>
+            </div>
+        </div>
+
+
+
+        <div class="service-container">
+
+
+            <div class="service">
+
+                <div class="service1">
+
+                    <p><img src="./img/bb-spectre-rolls.webp" alt=""> <br>
+
+                        <big style="font-size: 26px;">Spectre Black Badge</big> <br> <big>Rolls Royce</big></p>
+                </div>
+                <div class="price">
+                    <p><big style="font-weight: bold; color: blue;">₹ 11.01 Cr</big> <br>On-road price in New Delhi</p>
+                </div>
+                <div class="learn">
+                    <button class="custom-learn-more-btn"><a href="./login.html">Book Now</a>
+                        <span class="button-text"></span>
+                        <div class="circle"></div>
+                        <div class="arrow"></div>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="service2">
+                <p>
+                    <big style="font-size: 35px;font-weight: bold;">Rolls-Royce Spectre Black Badge </big><br><br><br>
+                    Rolls-Royce Spectre price for the base model is Rs. 11.01 Crore (on-road Delhi). Spectre price <br> for 2
+                    variants is listed below. <br><br>
+
+                    <big style="color: gray; font-weight: bold">Variants</big><br>
+                    <big style="color: brown;font-weight: bold;">Spectre Black Badge </big><br>
+                    102 kWh, Electric, <br>Automatic, 530 km <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 11.01 Crore</span> <br><br><br>
+
+                    <big style="color: gray;font-weight: bold">Variants</big><br>
+                    <big style="color:brown;font-weight: bold;">Spectre Coupe</big> <br>
+                    102 kWh, Electric, <br>Automatic, 530 km <br><br>
+                    <big style="color: gray;font-weight: bold;">Ex-Showroom <br>price</big> <br>
+                    <span style="color: blue;font-weight: bold;">Rs. 7.87 Crore</span>
+                </p>
+            </div>
+        </div>
+
+
+
+        <div class="main">
+            <div class="box">
+                <p>A force for progress; <br>
+                    powering, protecting and connecting people <br>everywhere. <br><br><br><br><br><br>
+                    &copy;Rolls-Royce plc 2025.All rights reserved.</p>
+
+            </div>
+            <div class="boxes">
+                <ul>
+                    <li><a href="./index.html">HOME</a></li><br>
+                    <li><a href="./about us.html">About us</a></li><br>
+                    <li><a href="./contact.html">Contact</a></li><br>
+                    <li><a href="./service.html">Product & Services</a></li><br>
+                </ul>
+            </div>
+
+            <div class="inbox">
+                <p> <big>FOLLOW US</big><br>
+                    <i class="fa-brands fa-square-facebook"></i>
+                    <i class="fa-brands fa-square-x-twitter"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </p>
+
+            </div>
+        </div>
+        </div>
+
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer">
+                <p><img src="./img/Mask group.png" alt="">
+                    &copy;copy writters and developers</p>
+            </div>
+
+            <div class="footer-1">
+                <ul>
+                    <li><a href="">Site map</a></li>
+                    <li><a href="">use of cookies</a></li>
+                    <li><a href="">Cookies setting</a></li>
+                    <li><a href="">Legal information</a></li>
+                    <li><a href="">Data privacy</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>
